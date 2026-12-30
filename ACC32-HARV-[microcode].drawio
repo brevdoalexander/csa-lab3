@@ -1,19 +1,19 @@
 <mxfile host="app.diagrams.net">
   <diagram name="ACC32-HARV" id="acc32">
-    <mxGraphModel dx="1451" dy="954" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2260" pageHeight="1400" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="2272" dy="1494" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2260" pageHeight="1400" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="frame" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=none;strokeWidth=1;connectable=0;pointerEvents=0;" value="" vertex="1">
           <mxGeometry height="1325" width="705" x="1520" y="35" as="geometry" />
         </mxCell>
-        <mxCell id="t3" parent="1" style="fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="ACC32-HARV   /   Микропрограммное управление" vertex="1">
+        <mxCell id="t3" parent="1" style="fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="ACC32-HARV" vertex="1">
           <mxGeometry height="30" width="499" x="40.5" y="21" as="geometry" />
         </mxCell>
-        <mxCell id="fetch" parent="1" style="fontFamily=Arial;fontSize=21;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Выборка команд&#xa;PC · IM · IR" vertex="1">
+        <mxCell id="fetch" parent="1" style="fontFamily=Arial;fontSize=21;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Т—Л–±–Њ—А–Ї–∞ –Ї–Њ–Љ–∞–љ–і" vertex="1">
           <mxGeometry height="130" width="310" x="100" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="branch" parent="1" style="fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Логика переходов&#xa;OP, ACC, V, C" vertex="1">
+        <mxCell id="branch" parent="1" style="fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Ы–Њ–≥–Є–Ї–∞ –њ–µ—А–µ—Е–Њ–і–Њ–≤" vertex="1">
           <mxGeometry height="130" width="245" x="590" y="150" as="geometry" />
         </mxCell>
         <mxCell id="jop" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;ellipse;fillColor=#111111;" value="" vertex="1">
@@ -54,10 +54,10 @@
         <mxCell id="addr" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;shape=stencil(jZBNDsIgEIVPw57Cpvta74HtVCYiNIBtvb2QIYokJm7IvDffMD9MDkGrFZjgO5MnJkTHeXqT1o1WYYUpkrkpj+pigDIheneDHedYatBq8BhzVo5MDovzcPXuYWfSq8pkju5uy70PqiudnrU6E2jQVuB7qIJ24n+273+zza/8a4QUTMYFqI3PJgsaQ4eo8+3myaJ7y/EF);" value="ADDR MUX" vertex="1">
           <mxGeometry height="250" width="150" x="450" y="360" as="geometry" />
         </mxCell>
-        <mxCell id="mar" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="MAR&#xa;32 бита" vertex="1">
+        <mxCell id="mar" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="MAR&#xa;32 –±–Є—В–∞" vertex="1">
           <mxGeometry height="70" width="130" x="740" y="450" as="geometry" />
         </mxCell>
-        <mxCell id="dm" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Память данных&#xa;DM · 32 бита" vertex="1">
+        <mxCell id="dm" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Я–∞–Љ—П—В—М –і–∞–љ–љ—Л—Е&#xa;(32 –±–Є—В–∞)" vertex="1">
           <mxGeometry height="155" width="205" x="1090" y="390" as="geometry" />
         </mxCell>
         <mxCell id="e19" edge="1" parent="1" source="fetch" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;exitX=0.8548387096774194;exitY=1.0;exitPerimeter=0;entryX=0.0;entryY=0.12;entryPerimeter=0;" target="addr">
@@ -120,14 +120,14 @@
         <mxCell id="t34" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="DADDR[31:0]" vertex="1">
           <mxGeometry height="30" width="109" x="925.5" y="452" as="geometry" />
         </mxCell>
-        <mxCell id="io" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Декодер адреса&#xa;0x80 → IN&#xa;0x84 → OUT&#xa;иначе → DM" vertex="1">
+        <mxCell id="io" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Ф–µ–Ї–Њ–і–µ—А –∞–і—А–µ—Б–∞&#xa;IN: 0x80&#xa;OUT: 0x84&#xa;DM: –Њ—Б—В–∞–ї—М–љ—Л–µ –∞–і—А–µ—Б–∞" vertex="1">
           <mxGeometry height="140" width="210" x="930" y="625" as="geometry" />
         </mxCell>
         <mxCell id="e36" edge="1" parent="1" source="jd" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=0.30952380952380953;entryY=0.0;entryPerimeter=0;" target="io">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p37" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="MEM_RD / WR" vertex="1">
-          <mxGeometry height="28" width="120" x="1003" y="582" as="geometry" />
+        <mxCell id="p37" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="MEM_RD , MEM_WR" vertex="1">
+          <mxGeometry height="55" width="120" x="1010" y="551" as="geometry" />
         </mxCell>
         <mxCell id="e38" edge="1" parent="1" source="p37" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;dashed=1;dashPattern=4 4;strokeWidth=1.6;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.6333333333333333;entryY=0.0;entryPerimeter=0;" target="io">
           <mxGeometry relative="1" as="geometry" />
@@ -140,13 +140,13 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="t40" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="DM_RD / WR" vertex="1">
-          <mxGeometry height="30" width="108" x="1166" y="553" as="geometry" />
+        <mxCell id="t40" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="DM_RD , DM_WR" vertex="1">
+          <mxGeometry height="30" width="120" x="1170" y="551" as="geometry" />
         </mxCell>
-        <mxCell id="in" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="IN · 0x80" vertex="1">
+        <mxCell id="in" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="IN (0x80)" vertex="1">
           <mxGeometry height="55" width="145" x="1260" y="625" as="geometry" />
         </mxCell>
-        <mxCell id="out" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="OUT · 0x84" vertex="1">
+        <mxCell id="out" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="OUT (0x84)" vertex="1">
           <mxGeometry height="55" width="145" x="1260" y="725" as="geometry" />
         </mxCell>
         <mxCell id="e43" edge="1" parent="1" source="io" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;dashed=1;dashPattern=4 4;strokeWidth=1.6;exitX=1.0;exitY=0.17857142857142858;exitPerimeter=0;entryX=0.0;entryY=0.45454545454545453;entryPerimeter=0;" target="in">
@@ -209,13 +209,13 @@
         <mxCell id="t57" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="IS_IN" vertex="1">
           <mxGeometry height="30" width="52" x="1098" y="779" as="geometry" />
         </mxCell>
-        <mxCell id="alu" parent="1" style="fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="АЛУ&#xa;32 бита" vertex="1">
+        <mxCell id="alu" parent="1" style="fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Р–Ы–£&#xa;32 –±–Є—В–∞" vertex="1">
           <mxGeometry height="140" width="165" x="735" y="855" as="geometry" />
         </mxCell>
-        <mxCell id="flags" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Флаги V, C" vertex="1">
+        <mxCell id="flags" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–§–ї–∞–≥–Є V, C" vertex="1">
           <mxGeometry height="72" width="140" x="725" y="650" as="geometry" />
         </mxCell>
-        <mxCell id="acc" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="ACC&#xa;32 бита" vertex="1">
+        <mxCell id="acc" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="ACC&#xa;32 –±–Є—В–∞" vertex="1">
           <mxGeometry height="70" width="125" x="475" y="890" as="geometry" />
         </mxCell>
         <mxCell id="wb" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;shape=stencil(jZBNDsIgEIVPw57Cpvta74HtVCYiNIBtvb2QIYokJm7IvDffMD9MDkGrFZjgO5MnJkTHeXqT1o1WYYUpkrkpj+pigDIheneDHedYatBq8BhzVo5MDovzcPXuYWfSq8pkju5uy70PqiudnrU6E2jQVuB7qIJ24n+273+zza/8a4QUTMYFqI3PJgsaQ4eo8+3myaJ7y/EF);" value="ACC MUX" vertex="1">
@@ -275,8 +275,8 @@
         <mxCell id="e79" edge="1" parent="1" source="p78" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;dashed=1;dashPattern=4 4;strokeWidth=1.6;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.7878787878787878;entryY=0.0;entryPerimeter=0;" target="alu">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p80" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="FLAGS_WR / CLR" vertex="1">
-          <mxGeometry height="28" width="150" x="717" y="586" as="geometry" />
+        <mxCell id="p80" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="FLAGS_WR, CLR_V, CLR_C" vertex="1">
+          <mxGeometry height="55" width="200" x="692" y="551" as="geometry" />
         </mxCell>
         <mxCell id="e81" edge="1" parent="1" source="p80" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;dashed=1;dashPattern=4 4;strokeWidth=1.6;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.4785714285714286;entryY=0.0;entryPerimeter=0;" target="flags">
           <mxGeometry relative="1" as="geometry" />
@@ -339,7 +339,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="t96" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="WDATA = ACC" vertex="1">
+        <mxCell id="t96" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="WDATA" vertex="1">
           <mxGeometry height="30" width="117" x="1041.5" y="318" as="geometry" />
         </mxCell>
         <mxCell id="e97" edge="1" parent="1" source="fetch" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;exitX=0.0;exitY=0.7692307692307693;exitPerimeter=0;entryX=0.0;entryY=0.17647058823529413;entryPerimeter=0;" target="wb">
@@ -392,22 +392,22 @@
             <mxPoint x="440" y="535" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="t106" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="READ_DATA · store_ind" vertex="1">
+        <mxCell id="t106" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="READ_DATA¬†" vertex="1">
           <mxGeometry height="30" width="184" x="133" y="504" as="geometry" />
         </mxCell>
-        <mxCell id="step" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Счётчик шагов&#xa;0 → выборка, далее +1" vertex="1">
+        <mxCell id="step" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–°—З–µ—В—З–Є–Ї –Љ–Є–Ї—А–Њ—И–∞–≥–Њ–≤" vertex="1">
           <mxGeometry height="90" width="230" x="110" y="1180" as="geometry" />
         </mxCell>
-        <mxCell id="rom" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Память микрокоманд&#xa;адрес: OP ‖ шаг" vertex="1">
+        <mxCell id="rom" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Я–∞–Љ—П—В—М –Љ–Є–Ї—А–Њ–Ї–Њ–Љ–∞–љ–і" vertex="1">
           <mxGeometry height="110" width="265" x="470" y="1170" as="geometry" />
         </mxCell>
-        <mxCell id="cu" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Управление&#xa;IR_WR · PC_WR · ADDR_SEL · MAR_WR&#xa;MEM_RD · MEM_WR · ALU_OP · FLAGS_WR / CLR&#xa;WB_SEL · ACC_WR · HALT → останов" vertex="1">
+        <mxCell id="cu" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–£—Б—В—А–Њ–є—Б—В–≤–Њ —Г–њ—А–∞–≤–ї–µ–љ–Є—П&#xa;IR_WR, PC_WR, ADDR_SEL, MAR_WR&#xa;MEM_RD, MEM_WR, ALU_OP&#xa;FLAGS_WR, CLR_V, CLR_C&#xa;WB_SEL, ACC_WR, HALT" vertex="1">
           <mxGeometry height="130" width="545" x="890" y="1160" as="geometry" />
         </mxCell>
         <mxCell id="e110" edge="1" parent="1" source="step" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="rom">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t111" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="Шаг" vertex="1">
+        <mxCell id="t111" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="STEP" vertex="1">
           <mxGeometry height="30" width="41" x="386.5" y="1193" as="geometry" />
         </mxCell>
         <mxCell id="e112" edge="1" parent="1" source="jop" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=0.49056603773584906;entryY=0.0;entryPerimeter=0;" target="rom">
@@ -431,13 +431,13 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="t115" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="END → 0" vertex="1">
+        <mxCell id="t115" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="END" vertex="1">
           <mxGeometry height="30" width="79" x="340.5" y="1288" as="geometry" />
         </mxCell>
         <mxCell id="e116" edge="1" parent="1" source="rom" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;dashed=1;dashPattern=4 4;strokeWidth=1.6;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="cu">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t117" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="Микрокоманда" vertex="1">
+        <mxCell id="t117" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="–Ь–Є–Ї—А–Њ–Ї–Њ–Љ–∞–љ–і–∞" vertex="1">
           <mxGeometry height="30" width="122" x="752" y="1192" as="geometry" />
         </mxCell>
         <mxCell id="p118" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="RESET" vertex="1">
@@ -446,22 +446,22 @@
         <mxCell id="e119" edge="1" parent="1" source="p118" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;dashed=1;dashPattern=4 4;strokeWidth=1.6;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="step">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t120" parent="1" style="fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="Выборка команд   /   PC · IM · IR" vertex="1">
+        <mxCell id="t120" parent="1" style="fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="–Т—Л–±–Њ—А–Ї–∞ –Ї–Њ–Љ–∞–љ–і" vertex="1">
           <mxGeometry height="30" width="339" x="1680.5" y="55" as="geometry" />
         </mxCell>
         <mxCell id="pcsel" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;shape=stencil(jZBNDsIgEIVPw57Cpvta74HtVCYiNIBtvb2QIYokJm7IvDffMD9MDkGrFZjgO5MnJkTHeXqT1o1WYYUpkrkpj+pigDIheneDHedYatBq8BhzVo5MDovzcPXuYWfSq8pkju5uy70PqiudnrU6E2jQVuB7qIJ24n+273+zza/8a4QUTMYFqI3PJgsaQ4eo8+3myaJ7y/EF);" value="PC MUX" vertex="1">
           <mxGeometry height="150" width="140" x="1610" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="pc" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="PC · 32" vertex="1">
+        <mxCell id="pc" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="PC (32 –±–Є—В–∞)" vertex="1">
           <mxGeometry height="70" width="120" x="1850" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="im" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Память команд&#xa;IM · 5 байт" vertex="1">
+        <mxCell id="im" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Я–∞–Љ—П—В—М –Ї–Њ–Љ–∞–љ–і (IM)" vertex="1">
           <mxGeometry height="115" width="200" x="1810" y="385" as="geometry" />
         </mxCell>
-        <mxCell id="ir" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="IR · 40 бит" vertex="1">
+        <mxCell id="ir" parent="1" style="fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="IR (40 –±–Є—В)" vertex="1">
           <mxGeometry height="70" width="160" x="1830" y="600" as="geometry" />
         </mxCell>
-        <mxCell id="decode" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Декодер полей&#xa;LEN = 1, 2, 3, 5&#xa;ADDR16_Z = zext16&#xa;SE8 = sext(offset)" vertex="1">
+        <mxCell id="decode" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Ф–µ–Ї–Њ–і–µ—А –њ–Њ–ї–µ–є&#xa;LEN = 1, 2, 3, 5&#xa;ADDR16_Z = zext16&#xa;SE8 = sext8" vertex="1">
           <mxGeometry height="145" width="240" x="1790" y="770" as="geometry" />
         </mxCell>
         <mxCell id="e126" edge="1" parent="1" source="pcsel" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="pc">
@@ -594,7 +594,7 @@
         <mxCell id="t157" parent="1" style="fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" value="IMM32" vertex="1">
           <mxGeometry height="30" width="60" x="2084" y="75" as="geometry" />
         </mxCell>
-        <mxCell id="ports" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="Выходы блока выборки&#xa;REL             ADDR16_Z             OP             IMM32" vertex="1">
+        <mxCell id="ports" parent="1" style="fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#111111;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;" value="–Т—Л—Е–Њ–і—Л –±–ї–Њ–Ї–∞ –≤—Л–±–Њ—А–Ї–Є" vertex="1">
           <mxGeometry height="75" width="510" x="1630" y="1190" as="geometry" />
         </mxCell>
         <mxCell id="e159" edge="1" parent="1" source="rel" style="edgeStyle=none;rounded=0;html=0;jumpStyle=arc;jumpSize=11;strokeColor=#111111;strokeWidth=2;endArrow=block;endSize=8;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.10784313725490197;entryY=0.0;entryPerimeter=0;" target="ports">
